@@ -117,7 +117,6 @@ function draw(){
  $("#ops").innerHTML=it.o.map((j,k)=>`<button class="op" type="button" data-k="${k}"><b>${"ABCD"[k]}</b><span>${it.r[j]}</span><em></em></button>`).join("");
  const fb=$("#fb");fb.hidden=true;fb.className="fb";fb.innerHTML="";
  const nx=$("#nx");nx.disabled=true;nx.textContent=S.i===N-1?"Selesai":"Next";
- $("#rs").dataset.q=S.t==null?"r":S.t;
  $("#pb").style.width=((S.i+(S.done?1:0))/N*100)+"%";
  if(S.done)mark();
  dots();
@@ -178,6 +177,10 @@ $("#th").onclick=()=>{const n=eff()==="dark"?"light":"dark";R.dataset.theme=n;ls
 $("#mb").onclick=()=>{const n=$("#nv"),o=n.hidden;n.hidden=!o;$("#mb").setAttribute("aria-expanded",String(o))};
 $("#sk").onclick=()=>$("#main").focus();
 $("#up").onclick=()=>scrollTo({top:0});
+const welcome=$("#welcome");
+$("#welcome-start").onclick=()=>welcome.close();
+$("#welcome-close").onclick=()=>welcome.close();
+welcome.addEventListener("close",()=>document.body.classList.remove("welcome-open"));
 addEventListener("scroll",()=>{const h=R.scrollHeight-innerHeight,y=scrollY;$("#rp").style.width=(h>0?y/h*100:0)+"%";$("#up").hidden=y<400},{passive:true});
 
 /* event */
@@ -203,4 +206,10 @@ function bestChip(){const b=+ls.get("jwm_best_r")||0,e=$("#bst");e.hidden=!b;if(
 fact();setInterval(fact,7000);bestChip();addEventListener("hashchange",()=>{if(!location.hash||location.hash==="#beranda")bestChip()});
 const glpos=e=>{const g=e.target.closest&&e.target.closest(".gl");if(g)g.classList.toggle("r",g.getBoundingClientRect().left>innerWidth/2)};document.addEventListener("mouseover",glpos);document.addEventListener("focusin",glpos);
 restore();
+const initialHash=location.hash;
+if(!initialHash)history.replaceState(null,"",location.pathname+location.search+"#beranda");
 addEventListener("hashchange",route);route();
+if(!initialHash||initialHash==="#beranda"){
+ document.body.classList.add("welcome-open");
+ welcome.showModal();
+}

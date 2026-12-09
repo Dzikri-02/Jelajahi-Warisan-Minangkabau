@@ -30,6 +30,7 @@ jelajah-warisan-minangkabau/
 - **Foto latar**: ganti `assets/beranda-background.jpeg`, atau ubah `--img` di `style.css`.
 
 ## Fitur
+- Panduan cara bermain tampil sebagai pop-up saat pertama kali membuka situs dan dapat ditutup atau dimulai.
 - Progres kuis tersimpan otomatis (berlaku 12 jam) sehingga aman saat halaman di-refresh.
 - Glosarium: istilah adat di materi dan penjelasan jawaban bisa disorot/diketuk untuk melihat artinya. Ubah daftar di objek `G` pada `script.js`.
 - Halaman hasil: skor naik bertahap, konfeti untuk skor 90 ke atas, dan tombol **Bagikan skor** yang membuat kartu gambar (PNG).

@@ -29,6 +29,20 @@
 </header>
 <div class="tri" aria-hidden="true"></div>
 
+<dialog class="welcome" id="welcome" aria-labelledby="welcome-title" aria-describedby="welcome-lead">
+ <button class="welcome-close" id="welcome-close" type="button" aria-label="Tutup panduan">×</button>
+ <p class="welcome-eyebrow">Selamat datang · Cara bermain</p>
+ <h2 id="welcome-title">Belajar sambil <span>menjelajah</span></h2>
+ <p class="welcome-lead" id="welcome-lead">Siap mengenal lebih dekat warisan budaya Minangkabau? Yuk, ikuti langkah berikut!</p>
+ <ol class="welcome-steps">
+  <li>Pilih salah satu dari lima topik atau mulai kuis secara acak.</li>
+  <li>Baca pertanyaan dan pilih satu dari empat pilihan jawaban.</li>
+  <li>Perhatikan tanda benar atau salah beserta penjelasan jawabannya.</li>
+  <li>Selesaikan kuis dan lihat skor serta peringkat hasil belajarmu.</li>
+ </ol>
+ <button class="welcome-start" id="welcome-start" type="button">Mengerti dan Mulai Jelajah <span aria-hidden="true">→</span></button>
+</dialog>
+
 <main id="main" tabindex="-1">
 <section id="beranda" class="v">
  <div class="hero"><div class="wrap"><div class="frame">
@@ -43,17 +57,19 @@
 <section id="materi" class="v sec" hidden><div class="wrap" id="mp"></div></section>
 
 <section id="cara" class="v sec" hidden><div class="wrap">
- <h2>Cara Bermain</h2>
+ <p class="guide-eyebrow">Selamat datang · Panduan jelajah</p>
+ <h2 class="guide-title"><span>Cara</span> <em>Bermain</em></h2>
+ <p class="guide-intro">Kenali materi, ikuti kuis, dan temukan seberapa jauh kamu memahami warisan Minangkabau.</p>
  <ol class="st">
-  <li>Pilih satu kartu topik di Beranda untuk membaca materi singkatnya.</li>
-  <li>Tekan Mulai kuis acak: seluruh 20 soal tampil dalam urutan acak. Kuis per topik berisi 4 soal.</li>
-  <li>Pilih jawaban A–D dengan klik, ketuk, atau tombol A–D di keyboard.</li>
-  <li>Baca penjelasan yang muncul seketika, lalu tekan Next atau Enter.</li>
-  <li>Lihat skor 0–100, peringkat, hasil per kategori, dan ulasan jawabanmu. Soal yang salah bisa diulang.</li>
+  <li><strong>Pilih topik</strong><span>Buka salah satu dari lima materi di Beranda untuk mengenal adat lebih dekat.</span></li>
+  <li><strong>Mulai kuis</strong><span>Kerjakan 20 soal acak atau pilih kuis per topik yang berisi 4 soal.</span></li>
+  <li><strong>Pilih jawaban</strong><span>Gunakan klik, ketuk, atau tombol A–D pada keyboard.</span></li>
+  <li><strong>Baca pembahasan</strong><span>Perhatikan tanda benar atau salah, pelajari penjelasan, lalu lanjutkan dengan Next atau Enter.</span></li>
+  <li><strong>Tinjau hasil</strong><span>Lihat skor, gelar, hasil per kategori, dan ulasan. Kamu juga bisa mengulang soal yang salah.</span></li>
  </ol>
  <h4>Peringkat berdasarkan skor</h4>
- <span class="rk g"><b>Penghulu Budaya</b>skor 90 ke atas</span><span class="rk"><b>Pandeka Nagari</b>skor 70 ke atas</span><span class="rk"><b>Anak Nagari</b>skor 40 ke atas</span><span class="rk"><b>Perantau Baru</b>di bawah 40</span>
- <p style="margin-top:22px"><button class="btn rd" type="button" data-q="r">Mulai kuis acak</button></p>
+ <div class="rank-grid"><span class="rk g"><b>Penghulu Budaya</b>skor 90 ke atas</span><span class="rk"><b>Pandeka Nagari</b>skor 70 ke atas</span><span class="rk"><b>Anak Nagari</b>skor 40 ke atas</span><span class="rk"><b>Perantau Baru</b>di bawah 40</span></div>
+ <p class="guide-actions"><a class="btn rd" href="#beranda">Masuk ke Beranda <span aria-hidden="true">→</span></a></p>
 </div></section>
 
 <section id="sumber" class="v sec" hidden><div class="wrap">
@@ -79,7 +95,7 @@
   <div class="pic" id="qp"></div>
  </div>
  <div class="ans"><div class="ops" id="ops"></div><button class="nx" id="nx" type="button" disabled>Next</button></div>
- <p class="tip">Tips: tekan A–D atau 1–4 di keyboard untuk menjawab, dan Enter untuk lanjut.</p><p class="qa"><button class="lnk" type="button" id="rs" data-q="r">↻ Ulangi dari awal</button><a class="lnk" href="#beranda">Keluar kuis</a></p>
+ <p class="tip">Tips: tekan A–D atau 1–4 di keyboard untuk menjawab, dan Enter untuk lanjut.</p>
 </div></section>
 
 <section id="hasil" class="v sec" hidden><div class="wrap" id="hs"></div></section>
