@@ -67,7 +67,7 @@ h2{color:var(--hd);font-weight:400;font-size:clamp(26px,5vw,36px);margin:0 0 14p
 .panel{display:grid;grid-template-columns:1fr 280px;gap:22px;align-items:center}
 .tag{display:inline-block;background:var(--r);color:#fff;font:700 12px var(--sf);padding:4px 12px;border-radius:99px}
 .panel h3{margin:12px 0 0;font-weight:400;font-size:clamp(20px,3vw,26px);line-height:1.35}
-.panel .pic{width:280px;height:190px;max-width:100%;justify-self:center;padding:0;overflow:hidden;border-radius:16px;background:#130f0e;box-shadow:none}.panel .pic svg{max-height:190px}.panel .pic img{display:block;width:100%;height:100%;min-width:0;min-height:0;max-width:none;max-height:none;object-fit:cover;border-radius:inherit;background:transparent}
+.panel .pic{width:280px;height:190px;max-width:100%;justify-self:center;padding:0;overflow:hidden;border-radius:16px;background:var(--pn);box-shadow:none}.panel .pic svg{max-height:190px}.panel .pic img{display:block;width:100%;height:100%;min-width:0;min-height:0;max-width:none;max-height:none;object-fit:cover;object-position:center;border-radius:inherit;background:transparent}
 .fb{margin-top:14px;padding:10px 14px;border-radius:10px;font:14px/1.55 var(--sf);border:1px solid}
 .fb.ok{background:var(--okb);color:var(--ok);border-color:var(--ok)}.fb.no{background:var(--nob);color:var(--no);border-color:var(--no)}
 .ans{display:grid;grid-template-columns:1fr 150px;gap:12px;margin-top:14px}

@@ -44,19 +44,26 @@ const Q=[
 [4,"Rumah Gadang pada umumnya dihuni oleh…","Keluarga besar dari garis keturunan ibu","Satu keluarga kecil dari garis ayah","Hanya penghulu","Hanya tamu","Rumah Gadang adalah rumah keluarga besar menurut garis ibu."],
 [4,"Rumah Gadang disebut gadang terutama karena…","Fungsinya sebagai lambang kaum dan pusat kehidupan","Ukuran bangunannya yang selalu sangat besar dan megah","Jumlah pintu dan jendelanya yang sangat banyak","Biaya pembangunannya yang sangat mahal","Gadang bermakna besar karena fungsinya yang esensial, bukan sekadar ukuran fisik."]];
 const QI={
+ 0:{src:"assets/kuis-garis-keturunan-1.jpeg",alt:"Rombongan perempuan Minangkabau mengenakan busana adat"},
  1:{src:"assets/kuis-pernikahan-adat.jpeg",alt:"Pasangan mengenakan busana adat dalam upacara pernikahan"},
+ 2:{src:"assets/kuis-garis-keturunan-2.jpeg",alt:"Perempuan Minangkabau mengenakan pakaian adat berwarna merah"},
+ 3:{src:"assets/kuis-kaum-adat.jpeg",alt:"Rombongan keluarga Minangkabau mengenakan pakaian adat"},
  4:{src:"assets/kuis-ciri-pusaka-tinggi.jpeg",alt:"Petani memanen padi di sawah sebagai gambaran harta pusaka kaum"},
+ 5:{src:"assets/kuis-pusaka-tinggi.jpeg",alt:"Rumah Gadang dan hamparan sawah di kawasan Minangkabau"},
+ 6:{src:"assets/kuis-harta-pusaka.jpeg",alt:"Koin emas sebagai gambaran harta pusaka"},
+ 7:{src:"assets/materi-harta-pusaka.jpeg",alt:"Perhiasan emas sebagai contoh harta pusaka"},
  8:{src:"assets/kuis-harta-pencaharian-hasil.jpeg",alt:"Keluarga mengumpulkan hasil panen sebagai gambaran harta pencaharian"},
  9:{src:"assets/kuis-harta-pencaharian-pasar-2.jpeg",alt:"Kegiatan jual beli hasil bumi di pasar"},
- 10:{src:"assets/kuis-harta-pencaharian-pasar.jpeg",alt:"Para pedagang perempuan menjual hasil bumi di pasar"},
- 5:{src:"assets/kuis-musyawarah-kaum.jpeg",alt:"Para pemuka adat duduk bermusyawarah"},
- 7:{src:"assets/kuis-pusaka-tinggi.jpeg",alt:"Rumah Gadang dan hamparan sawah di kawasan Minangkabau"},
+ 10:{src:"assets/kuis-mata-pencaharian-panen.jpeg",alt:"Perempuan memetik hasil perkebunan di ladang"},
+ 11:{src:"assets/materi-harta-pencaharian.jpeg",alt:"Perempuan memanen hasil kebun sebagai harta pencaharian"},
  12:{src:"assets/kuis-mamak.jpeg",alt:"Para mamak dan pemuka adat duduk bersama dalam musyawarah"},
  13:{src:"assets/kuis-penghulu.jpeg",alt:"Para penghulu berkumpul dalam acara adat"},
  14:{src:"assets/kuis-musyawarah.jpeg",alt:"Para laki-laki bermusyawarah di dalam rumah"},
+ 15:{src:"assets/kuis-musyawarah-kaum.jpeg",alt:"Para pemuka adat duduk bermusyawarah"},
  16:{src:"assets/kuis-atap-gonjong.jpeg",alt:"Detail atap bergonjong pada Rumah Gadang"},
  17:{src:"assets/kuis-bentuk-rumah-gadang.jpeg",alt:"Rumah Gadang berpanggung dengan atap gonjong di Minangkabau"},
- 18:{src:"assets/kuis-rumah-gadang-keluarga.jpeg",alt:"Deretan Rumah Gadang di tengah persawahan"}
+ 18:{src:"assets/kuis-rumah-gadang-keluarga.jpeg",alt:"Deretan Rumah Gadang di tengah persawahan"},
+ 19:{src:"assets/materi-rumah-gadang.jpeg",alt:"Rumah Gadang dengan latar Gunung Marapi"}
 };
 
 const $=s=>document.querySelector(s),V=[...document.querySelectorAll(".v")],R=document.documentElement;
