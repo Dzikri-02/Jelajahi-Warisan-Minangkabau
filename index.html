@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jelajah Warisan Minangkabau</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8F%A0%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i0" viewBox="0 0 24 24"><path d="M12 3c-2.5 0-4 2-4 4.5S9.5 12 12 12s4-2 4-4.5S14.5 3 12 3zM4 21c0-4.5 3.5-7.5 8-7.5s8 3 8 7.5z"/><path d="M9 7.5c1.5-.5 4.5-.5 6 0"/></symbol>
+<symbol id="i1" viewBox="0 0 24 24"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14"/></symbol>
+<symbol id="i2" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3 3 7 3s7-1.3 7-3v-6"/></symbol>
+<symbol id="i3" viewBox="0 0 24 24"><circle cx="12" cy="7" r="2.5"/><circle cx="5" cy="10" r="2"/><circle cx="19" cy="10" r="2"/><path d="M7 20c0-3.5 2.2-6 5-6s5 2.5 5 6M2 18c0-2.5 1.5-4 3.5-4M22 18c0-2.5-1.5-4-3.5-4"/></symbol>
+<symbol id="i4" viewBox="0 0 24 24"><path d="M2 12c3-1 4-4 4-8 1.5 3 3 4 6 4s4.500-1 6-4c0 4 1 7 4 8M5 12v9M19 12v9M3 21h18M9 21v-6h6v6"/></symbol>
+</defs></svg>
+
+<button class="skip" id="sk" type="button">Lewati ke konten utama</button>
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#beranda"><span class="logo"><svg class="i"><use href="#i4"/></svg></span><span>Warisan Adat Minangkabau</span></a>
+  <button class="pill" id="th" type="button" aria-label="Ganti tema gelap atau terang"><span id="ti">◐</span><span>Tema</span></button>
+  <button class="ic" id="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nv">☰</button>
+ </div>
+ <nav id="nv" hidden aria-label="Navigasi utama"><a href="#beranda">Beranda</a><a href="#materi-matrilineal">Jelajahi Materi</a><a href="#cara">Cara Bermain</a><button type="button" data-q="r">Mulai Kuis Acak</button><a href="#sumber">Sumber Materi</a></nav>
+ <div id="rp"></div>
+</header>
+<div class="tri" aria-hidden="true"></div>
+
+<main id="main" tabindex="-1">
+<section id="beranda" class="v">
+ <div class="hero"><div class="wrap"><div class="frame">
+  <h1>Jelajahi warisan Minangkabau</h1>
+  <p>Pelajari sistem kekerabatan matrilineal, harta pusaka tinggi dan rendah, harta pencaharian, peran keluarga dan kaum, serta Rumah Gadang lewat materi singkat dan kuis interaktif.</p>
+  <button class="btn b1" type="button" data-q="r">Mulai kuis acak</button><a class="btn b2" href="#cara">Lihat cara bermain</a>
+  <div class="cards" id="cards"></div>
+  <div class="fact"><p id="fct" aria-live="off"></p><p id="bst" hidden></p></div>
+ </div></div></div>
+</section>
+
+<section id="materi" class="v sec" hidden><div class="wrap" id="mp"></div></section>
+
+<section id="cara" class="v sec" hidden><div class="wrap">
+ <h2>Cara Bermain</h2>
+ <ol class="st">
+  <li>Pilih satu kartu topik di Beranda untuk membaca materi singkatnya.</li>
+  <li>Tekan Mulai kuis acak: seluruh 20 soal tampil dalam urutan acak. Kuis per topik berisi 4 soal.</li>
+  <li>Pilih jawaban A–D dengan klik, ketuk, atau tombol A–D di keyboard.</li>
+  <li>Baca penjelasan yang muncul seketika, lalu tekan Next atau Enter.</li>
+  <li>Lihat skor 0–100, peringkat, hasil per kategori, dan ulasan jawabanmu. Soal yang salah bisa diulang.</li>
+ </ol>
+ <h4>Peringkat berdasarkan skor</h4>
+ <span class="rk g"><b>Penghulu Budaya</b>skor 90 ke atas</span><span class="rk"><b>Pandeka Nagari</b>skor 70 ke atas</span><span class="rk"><b>Anak Nagari</b>skor 40 ke atas</span><span class="rk"><b>Perantau Baru</b>di bawah 40</span>
+ <p style="margin-top:22px"><button class="btn rd" type="button" data-q="r">Mulai kuis acak</button></p>
+</div></section>
+
+<section id="sumber" class="v sec" hidden><div class="wrap">
+ <h2>Sumber Materi</h2>
+ <p style="font:15px/1.7 var(--sf)">Materi dan soal disusun dari jurnal berikut. Istilah adat dapat berbeda antardaerah dan antarpenulis, sehingga teks memakai kata umumnya bila sumber tidak seragam.</p>
+ <ol class="rf">
+  <li>Afdillah, F., Yefrizwati, Sembiring, I. A., &amp; Ketaren, M. M. (2024). Harta pusaka tinggi oleh perseorangan dalam masyarakat adat Minangkabau (studi putusan Nomor 26/Pdt.G/2013/PN.BS). <i>Jurnal Media Akademik, 2</i>(1), 898–951.</li>
+  <li>Haron, M. S., &amp; Hanifuddin, I. (2012). Harta dalam konsepsi adat Minangkabau. <i>Juris, 11</i>(1).</li>
+  <li>Muhdaliha, B. (2022). Menilik masyarakat Minangkabau melalui Rumah Gadang. <i>Kartala Visual Studies</i>.</li>
+  <li>Munir, M. (2015). Sistem kekerabatan dalam kebudayaan Minangkabau: perspektif aliran filsafat strukturalisme Jean Claude Levi-Strauss. <i>Jurnal Filsafat, 25</i>(1).</li>
+  <li>Saputri, W., Ferdana, M. R., Puspita, L., &amp; Irfanda, H. (t.t.). Sistem kekerabatan matrilineal Minangkabau dan pengaruhnya terhadap kedudukan perempuan dalam struktur sosial budaya masyarakat. (Nama jurnal dan tahun belum tertera pada berkas.)</li>
+  <li>Sukmawati, E. (2019). Filosofi sistem kekerabatan matrilineal sebagai perlindungan sosial keluarga pada masyarakat Minangkabau. <i>Empati, 8</i>(1), 12–26.</li>
+ </ol>
+ <h4>Perbedaan antarsumber</h4>
+ <p style="font:15px/1.7 var(--sf)">Pusaka rendah menjadi pusaka tinggi setelah dua keturunan (Haron &amp; Hanifuddin), empat generasi (Afdillah dkk., mengutip Yaswirman), atau pada generasi termuda (Sukmawati). Ciri matrilineal disebut tujuh (Munir) atau delapan (Sukmawati). Syarat gadai pusaka tinggi disebut empat keadaan (Haron &amp; Hanifuddin; Afdillah dkk.) atau tiga alasan (Sukmawati).</p>
+</div></section>
+
+<section id="kuis" class="v sec" hidden><div class="wrap">
+ <div class="mt"><h2>Kuis Adat dan Warisan Minangkabau</h2><span class="sc"><span id="qn"></span> &nbsp; <span id="qs"></span></span></div>
+ <div class="bar"><i id="pb"></i></div><div class="dots" id="dots" aria-hidden="true"></div>
+ <div class="box panel">
+  <div><span class="tag" id="qt"></span><h3 id="qq"></h3><div id="fb" class="fb" role="status" aria-live="polite" hidden></div></div>
+  <div class="pic" id="qp" aria-hidden="true"></div>
+ </div>
+ <div class="ans"><div class="ops" id="ops"></div><button class="nx" id="nx" type="button" disabled>Next</button></div>
+ <p class="tip">Tips: tekan A–D atau 1–4 di keyboard untuk menjawab, dan Enter untuk lanjut.</p><p class="qa"><button class="lnk" type="button" id="rs" data-q="r">↻ Ulangi dari awal</button><a class="lnk" href="#beranda">Keluar kuis</a></p>
+</div></section>
+
+<section id="hasil" class="v sec" hidden><div class="wrap" id="hs"></div></section>
+</main>
+
+<button class="up" id="up" type="button" aria-label="Kembali ke atas" hidden>↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
