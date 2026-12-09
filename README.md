@@ -10,7 +10,10 @@ jelajah-warisan-minangkabau/
 ├── style.css       tampilan, tema terang/gelap, responsif
 ├── script.js       data materi, bank soal, logika kuis, tema, rute
 └── assets/
-    └── rumah-gadang.jpeg   foto latar (diburamkan lewat CSS)
+    ├── beranda-background.jpeg   foto latar beranda (diburamkan lewat CSS)
+    ├── materi-*.jpeg             foto untuk tiap topik materi
+    ├── kuis-*.jpeg               foto pendukung untuk pertanyaan kuis
+    └── rumah-gadang.jpeg         foto lama
 ```
 
 ## Menjalankan di VS Code
@@ -23,7 +26,8 @@ jelajah-warisan-minangkabau/
 - **Soal**: array `Q` di `script.js`. Format: `[indeksTopik, "pertanyaan", "jawaban benar", "salah1", "salah2", "salah3", "penjelasan"]`.
   Urutan pilihan A-D diacak otomatis. Kuis acak memakai seluruh soal (saat ini 20). Jika menambah soal, ubah angka `20` pada fungsi `mk` bila ingin membatasi jumlah per sesi.
 - **Warna dan tema**: variabel di `:root` pada `style.css`. Ada varian terang dan gelap.
-- **Foto latar**: ganti berkas di `assets/`, atau ubah `--img` di `style.css`.
+- **Foto materi dan kuis**: ubah daftar `MI` dan `QI` di `script.js`.
+- **Foto latar**: ganti `assets/beranda-background.jpeg`, atau ubah `--img` di `style.css`.
 
 ## Fitur
 - Progres kuis tersimpan otomatis (berlaku 12 jam) sehingga aman saat halaman di-refresh.

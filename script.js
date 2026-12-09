@@ -6,6 +6,14 @@ D+'Tumpukan koin"><g fill="#e8b339" stroke="#130f0e" stroke-width="2"><ellipse c
 D+'Sosok mamak berpakaian adat"><rect x="46" y="8" width="108" height="144" rx="14" fill="#b3201a"/><path d="M58 152c0-34 18-52 42-52s42 18 42 52z" fill="#130f0e"/><circle cx="100" cy="82" r="22" fill="#eab08a"/><path d="M76 74c0-22 12-32 24-32s24 10 24 32c-10-8-38-8-48 0z" fill="#130f0e"/><path d="M80 50h40l-6-16H86z" fill="#130f0e"/></svg>',
 D+'Rumah Gadang"><path d="M20 78Q44 68 46 22Q56 52 78 62L100 40L122 62Q144 52 154 22Q156 68 180 78Z" fill="#e8b339"/><rect x="34" y="78" width="132" height="50" fill="#b3201a"/><path d="M26 78h148l-8 12H34z" fill="#8a1712"/><path d="M50 92v60M84 92v60M118 92v60M152 92v60" stroke="#fff3dc" stroke-width="4"/><rect x="90" y="100" width="20" height="28" fill="#130f0e"/></svg>'];
 
+const MI=[
+ {src:"assets/materi-matrilineal.jpeg",alt:"Busana adat Minangkabau dalam sebuah prosesi"},
+ {src:"assets/materi-harta-pusaka.jpeg",alt:"Perhiasan emas sebagai contoh harta pusaka"},
+ {src:"assets/materi-harta-pencaharian.jpeg",alt:"Perempuan memanen padi di sawah"},
+ {src:"assets/materi-keluarga-kaum.jpeg",alt:"Musyawarah keluarga di dalam Rumah Gadang"},
+ {src:"assets/materi-rumah-gadang.jpeg",alt:"Rumah Gadang dengan latar Gunung Marapi"}
+];
+const photo=p=>`<img src="${p.src}" alt="${p.alt}">`;
 // [nama, ikon, slug, label kartu, pengantar, [[judul, isi] x4], sumber]
 const T=[
 ["Sistem Matrilineal","i0","matrilineal","Sistem Matrilineal","Sistem kekerabatan matrilineal merupakan ciri penting adat Minangkabau. Garis keturunan dan keanggotaan suku ditelusuri melalui pihak ibu.",[["Garis keturunan","Keturunan dihitung dari pihak ibu, sehingga anak menjadi bagian dari suku ibunya."],["Suku dan pernikahan","Orang sesuku dianggap seketurunan. Adat melarang menikah sesama suku, bahkan jika berbeda nagari, sehingga pernikahan dilakukan dengan orang di luar suku."],["Peran ayah","Secara tradisional ayah (urang sumando) dipandang sebagai tamu di rumah istri, sedangkan pembinaan kemenakan dipimpin mamak. Perannya menguat karena merantau, pengaruh Islam, dan pendidikan, tanpa mengubah sistem menjadi patrilineal."],["Kaum dan jurai","Kaum (dahulu disebut paruik) adalah kelompok seketurunan dari nenek perempuan yang sama. Jurai adalah pecahan dari kaum."]],"Munir (2015); Sukmawati (2019); Saputri dkk."],
@@ -35,6 +43,16 @@ const Q=[
 [4,"Bentuk umum Rumah Gadang adalah…","Rumah panggung berbahan kayu","Rumah beton bertingkat dengan atap datar","Rumah tanpa tiang yang langsung di tanah","Rumah apung di atas sungai","Rumah Gadang berupa rumah panggung kayu dengan atap gonjong."],
 [4,"Rumah Gadang pada umumnya dihuni oleh…","Keluarga besar dari garis keturunan ibu","Satu keluarga kecil dari garis ayah","Hanya penghulu","Hanya tamu","Rumah Gadang adalah rumah keluarga besar menurut garis ibu."],
 [4,"Rumah Gadang disebut gadang terutama karena…","Fungsinya sebagai lambang kaum dan pusat kehidupan","Ukuran bangunannya yang selalu sangat besar dan megah","Jumlah pintu dan jendelanya yang sangat banyak","Biaya pembangunannya yang sangat mahal","Gadang bermakna besar karena fungsinya yang esensial, bukan sekadar ukuran fisik."]];
+const QI={
+ 1:{src:"assets/kuis-pernikahan-adat.jpeg",alt:"Pasangan mengenakan busana adat dalam upacara pernikahan"},
+ 4:{src:"assets/kuis-harta-pusaka.jpeg",alt:"Koin emas dalam peti kayu sebagai gambaran harta pusaka"},
+ 5:{src:"assets/kuis-musyawarah-kaum.jpeg",alt:"Para pemuka adat duduk bermusyawarah"},
+ 12:{src:"assets/kuis-kaum-adat.jpeg",alt:"Rombongan keluarga mengenakan pakaian adat Minangkabau"},
+ 13:{src:"assets/kuis-penghulu.jpeg",alt:"Para penghulu berkumpul dalam acara adat"},
+ 14:{src:"assets/kuis-musyawarah.jpeg",alt:"Para laki-laki bermusyawarah di dalam rumah"},
+ 16:{src:"assets/kuis-rumah-gadang-detail.jpeg",alt:"Detail ukiran dan gonjong Rumah Gadang"},
+ 18:{src:"assets/kuis-rumah-gadang.jpeg",alt:"Rumah Gadang sebagai tempat tinggal keluarga besar"}
+};
 
 const $=s=>document.querySelector(s),V=[...document.querySelectorAll(".v")],R=document.documentElement;
 const rk=s=>s>=90?["Penghulu Budaya","Luar biasa! Pemahamanmu tentang adat Minangkabau sangat baik."]:s>=70?["Pandeka Nagari","Kuat sekali. Tinggal beberapa hal lagi untuk jadi penghulu budaya."]:s>=40?["Anak Nagari","Bagus, kamu sudah mengenal dasarnya. Baca materi lalu coba lagi."]:["Perantau Baru","Tidak apa-apa, setiap perantau mulai dari langkah pertama. Pelajari materi, lalu coba lagi."];
@@ -49,7 +67,7 @@ function mk(t){const pool=t==null?Q:t==="w"?S.log.filter(x=>!x.ok).map(x=>x.r):Q
 function persist(){try{if(!S||S.fin){localStorage.removeItem("jwm_quiz");return}ls.set("jwm_quiz",JSON.stringify({ts:Date.now(),t:S.t,t0:S.t0,i:S.i,c:S.c,done:S.done,pk:S.pk,pok:S.pok,q:S.q.map(x=>[Q.indexOf(x.r),x.o]),lg:S.log.map(x=>[Q.indexOf(x.r),x.j])}))}catch(e){}}
 function restore(){try{const d=JSON.parse(ls.get("jwm_quiz")||"null");if(!d||Date.now()-d.ts>432e5)return;const q=d.q.map(([n,o])=>({r:Q[n],o}));if(q.some(x=>!x.r))return;const log=d.lg.map(([n,j])=>{const r=Q[n];return{t:r[0],q:r[1],you:r[j],ans:r[2],ok:j===2,e:r[6],r,j}});S={t:d.t,t0:d.t0,q,i:d.i,c:d.c,done:d.done,pk:d.pk,pok:d.pok,fin:false,log}}catch(e){}}
 function confetti(){const c=document.createElement("canvas");c.style.cssText="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40";document.body.appendChild(c);const x=c.getContext("2d");c.width=innerWidth;c.height=innerHeight;const cl=["#e8b339","#b3201a","#fff3dc","#8a1712"],P=Array.from({length:130},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*.6,w:6+Math.random()*6,h:8+Math.random()*8,vx:-1.5+Math.random()*3,vy:2+Math.random()*3.5,r:Math.random()*6,vr:-.2+Math.random()*.4,c:cl[Math.random()*4|0]}));let t=0;(function f(){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.w/2,-p.h/2,p.w,p.h);x.restore()});if(++t<190)requestAnimationFrame(f);else c.remove()})()}
-function pop(sc){const g=$("#rg"),n=$(".ring .n"),end=(2.827*sc).toFixed(1)+" 283";if(matchMedia("(prefers-reduced-motion:reduce)").matches){g.style.strokeDasharray=end;n.textContent=sc;return}requestAnimationFrame(()=>requestAnimationFrame(()=>{g.style.strokeDasharray=end}));const t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1000);n.textContent=Math.round(sc*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0);if(sc>=90)confetti()}
+function pop(sc){const g=$(".score-ring"),n=$("#score-value");if(matchMedia("(prefers-reduced-motion:reduce)").matches){g.style.setProperty("--score",sc+"%");n.textContent=sc}else{requestAnimationFrame(()=>requestAnimationFrame(()=>g.style.setProperty("--score",sc+"%")));const t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1000);n.textContent=Math.round(sc*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)}if(sc>=90)confetti()}
 function share(){const N=S.q.length,sc=Math.round(S.c/N*100),rn=rk(sc)[0],c=document.createElement("canvas");c.width=c.height=1080;const x=c.getContext("2d"),g=x.createLinearGradient(0,0,0,1080);g.addColorStop(0,"#8a1712");g.addColorStop(1,"#130f0e");x.fillStyle=g;x.fillRect(0,0,1080,1080);x.fillStyle="#e8b339";for(let i=0;i<27;i++){x.beginPath();x.moveTo(i*40,0);x.lineTo(i*40+20,28);x.lineTo(i*40+40,0);x.fill();x.beginPath();x.moveTo(i*40,1080);x.lineTo(i*40+20,1052);x.lineTo(i*40+40,1080);x.fill()}
 x.strokeStyle="#e8b339";x.lineWidth=4;x.strokeRect(60,70,960,940);x.textAlign="center";x.fillStyle="#fff3dc";x.font="46px Georgia,serif";x.fillText("Jelajah Warisan Minangkabau",540,190);x.lineWidth=26;x.lineCap="round";x.strokeStyle="rgba(255,243,220,.18)";x.beginPath();x.arc(540,480,200,0,7);x.stroke();x.strokeStyle="#e8b339";x.beginPath();x.arc(540,480,200,-Math.PI/2,-Math.PI/2+Math.PI*2*sc/100);x.stroke();x.fillStyle="#fff3dc";x.font="150px Georgia,serif";x.fillText(sc,540,525);x.font="30px system-ui,sans-serif";x.fillText(S.c+" dari "+N+" benar",540,580);x.fillStyle="#e8b339";x.font="bold 84px Georgia,serif";x.fillText(rn,540,790);x.fillStyle="#fff3dc";x.font="30px system-ui,sans-serif";x.fillText("Kuis Adat dan Warisan Minangkabau",540,860);x.fillText("Waktu "+Math.floor(S.dur/60)+" menit "+S.dur%60+" detik",540,910);
 const u=c.toDataURL("image/png");$("#shr").innerHTML=`<p style="font:14px/1.6 var(--sf);margin:18px 0 8px">Tekan lama (ponsel) atau klik kanan (komputer) pada gambar untuk menyimpannya.</p><img alt="Kartu skor ${sc}, ${rn}" src="${u}" style="max-width:min(360px,100%);border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.3)"><p><a class="lnk" download="skor-kuis-minangkabau.png" href="${u}">Unduh gambar</a></p>`;c.toBlob(b=>{try{const f=new File([b],"skor.png",{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f],text:"Skor saya "+sc+" ("+rn+") di Jelajah Warisan Minangkabau"}).catch(()=>{})}catch(e){}})}
@@ -65,6 +83,7 @@ function route(){
  if(n==="kuis"&&(!S||S.fin))S=mk(null);
  if(n==="hasil"&&(!S||!S.fin))n="beranda";
  V.forEach(v=>v.hidden=v.id!==n);
+ document.body.classList.toggle("showing-result",n==="hasil");
  if(n==="kuis")draw();if(n==="hasil")res();if(n==="materi")mat(ct);
  $("#nv").hidden=true;$("#mb").setAttribute("aria-expanded","false");scrollTo(0,0);
  if(!first){const h=$("#"+n+" h1,#"+n+" h2");if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}
@@ -74,7 +93,7 @@ function route(){
 function mat(i){
  const t=T[i];
  $("#mp").innerHTML=`${via&&S&&!S.fin?"":`<a class="bk" href="#beranda">← Kembali ke beranda</a>`}${via&&S&&!S.fin?`<a class="btn b1" href="#kuis" style="padding:6px 14px;margin:0 0 22px ${via?0:10}px">▶ Lanjutkan kuis (soal ${S.i+1} dari ${S.q.length})</a>`:""}
- <div class="mh"><div class="pic">${IL[i]}</div><div><h1>${t[0]}</h1><p>${gl(t[4])}</p>
+ <div class="mh"><div class="pic">${photo(MI[i])}</div><div><h1>${t[0]}</h1><p>${gl(t[4])}</p>
  <button class="btn rd" type="button" data-q="${i}">Mulai kuis ${t[0]} (${Q.filter(r=>r[0]===i).length} soal)</button><button class="btn ol" type="button" data-q="r">Kuis acak semua kategori</button></div></div>
  <div class="pts">${t[5].map(p=>`<div class="pt"><h3>${p[0]}</h3><p>${gl(p[1])}</p></div>`).join("")}</div>
  <p class="src">Sumber: ${t[6]}. Daftar lengkap ada di halaman <a href="#sumber">Sumber Materi</a>.</p><p class="sub">Jelajahi kategori lain</p><div class="chips">${T.map((x,k)=>k===i?"":`<a href="#materi-${x[2]}">${x[0]}</a>`).join("")}</div>`;
@@ -94,7 +113,7 @@ function draw(){
  persist();
  const it=S.q[S.i],N=S.q.length,t=T[it.r[0]];
  $("#qn").textContent=`Soal ${S.i+1} dari ${N}`;$("#qs").textContent=`Benar: ${S.c}`;
- $("#qt").textContent=t[0];$("#qq").textContent=it.r[1];$("#qp").innerHTML=IL[it.r[0]];
+ $("#qt").textContent=t[0];$("#qq").textContent=it.r[1];$("#qp").innerHTML=photo(QI[Q.indexOf(it.r)]||MI[it.r[0]]);
  $("#ops").innerHTML=it.o.map((j,k)=>`<button class="op" type="button" data-k="${k}"><b>${"ABCD"[k]}</b><span>${it.r[j]}</span><em></em></button>`).join("");
  const fb=$("#fb");fb.hidden=true;fb.className="fb";fb.innerHTML="";
  const nx=$("#nx");nx.disabled=true;nx.textContent=S.i===N-1?"Selesai":"Next";
@@ -123,10 +142,32 @@ function res(){
  const bt=w?"Ulangan soal yang salah tidak dihitung sebagai skor terbaik.":sc>=S.best?`Skor ini adalah yang terbaik sejauh ini: ${sc}`:`Skor terbaikmu sejauh ini: ${S.best}`;
  const cat=T.map((t,i)=>{const l=S.log.filter(x=>x.t===i),c=l.filter(x=>x.ok).length;return l.length?`<div class="cat"><span>${t[0]}</span><div class="bar"><i style="width:${c/l.length*100}%"></i></div><b>${c}/${l.length}</b></div>`:""}).join("");
  const bad=S.log.filter(x=>!x.ok);
- $("#hs").innerHTML=`<div class="rs"><svg class="ring" viewBox="0 0 100 100" role="img" aria-label="Skor ${sc}, ${S.c} dari ${N} benar"><circle cx="50" cy="50" r="45" fill="none" stroke="var(--bar)" stroke-width="8"/><circle cx="50" cy="50" r="45" fill="none" stroke="var(--r)" stroke-width="8" stroke-linecap="round" id="rg" stroke-dasharray="0 283" transform="rotate(-90 50 50)"/><text class="n" x="50" y="54" text-anchor="middle">0</text><text class="s" x="50" y="68" text-anchor="middle">${S.c} dari ${N} benar</text></svg><div><h2>${rn}</h2><p>${msg}</p><p><strong>${bt}</strong></p><p>Waktu: ${Math.floor(S.dur/60)} menit ${S.dur%60} detik</p></div></div>
- <h4>Hasil per kategori</h4>${cat}
- <h4>Ulasan jawaban</h4>${bad.length?bad.map(x=>`<div class="rv"><b>${x.q}</b><br>Jawabanmu: <del>${x.you}</del>. Yang benar: <strong>${x.ans}</strong><br>${x.e}</div>`).join(""):`<p style="font:15px var(--sf)">Sempurna! Tidak ada jawaban yang keliru.</p>`}
- <p style="margin-top:24px"><button class="btn rd" type="button" data-q="r">Main lagi</button>${bad.length?`<button class="btn ol" type="button" data-q="w">Ulangi soal yang salah (${bad.length})</button>`:""}<button class="btn ol" type="button" id="shb">Bagikan skor</button><a class="btn ol" href="#beranda">Ke beranda</a></p><div id="shr"></div>`;pop(sc);
+ const reviews=bad.length?bad.map(x=>{const t=T[x.t];return `<article class="answer-review"><h3>${x.q}</h3><p class="answer-wrong"><b>Jawabanmu</b><span>${x.you}</span></p><p class="answer-correct"><b>Jawaban yang benar</b><span>${x.ans}</span></p><p class="answer-explanation">${gl(x.e)}</p><a class="material-link" href="#materi-${t[2]}">Pelajari materi: ${t[0]} →</a></article>`}).join(""):`<p class="perfect-review"><strong>Semua jawaban benar!</strong> Pertahankan pemahamanmu tentang adat Minangkabau.</p>`;
+ const headline=sc>=90?"Luar biasa!":sc>=70?"Hebat, teruskan!":sc>=40?"Terus berkembang!":"Ayo belajar lagi!";
+ $("#hs").innerHTML=`<div class="result-page">
+  <section class="result-card" aria-labelledby="result-title">
+   <p class="result-eyebrow">Perjalanan selesai</p>
+   <div class="result-medal" aria-hidden="true">✦</div>
+   <h2 class="result-title" id="result-title">${headline}</h2>
+   <p class="result-message">${msg}</p>
+   <div class="score-ring" style="--score:0%" role="img" aria-label="Skor ${sc} dari 100"><div class="score-center"><span id="score-value">0</span><small>Skor</small></div></div>
+   <div class="score-stats" aria-label="Ringkasan jawaban">
+    <div><strong>${S.c}</strong><span>Jawaban benar</span></div>
+    <div><strong>${N-S.c}</strong><span>Jawaban salah</span></div>
+    <div><strong>${N}</strong><span>Total soal</span></div>
+   </div>
+   <div class="earned-rank"><span>Gelar yang diraih</span><strong>${rn}</strong></div>
+   <p class="result-thanks">Terima kasih telah menjelajahi warisan budaya Minangkabau!</p>
+   <p class="result-meta"><strong>${bt}</strong><span>Waktu: ${Math.floor(S.dur/60)} menit ${S.dur%60} detik</span></p>
+   <div class="result-actions"><button class="btn result-retry" type="button" data-q="r">Coba lagi</button><a class="btn result-home" href="#beranda">Kembali ke Beranda</a></div>
+   <div class="result-secondary">${bad.length?`<button class="lnk" type="button" data-q="w">Ulangi soal yang salah (${bad.length})</button>`:""}<button class="lnk" type="button" id="shb">Bagikan skor</button></div>
+   <div id="shr"></div>
+  </section>
+  <div class="result-reviews">
+   <details class="result-fold" open><summary>Hasil per kategori</summary><div class="category-results">${cat||`<p>Belum ada hasil kategori untuk sesi ini.</p>`}</div></details>
+   <details class="result-fold" open><summary>Ulasan materi <span>${bad.length?`${bad.length} perlu dipelajari`:"tuntas"}</span></summary><div class="answer-reviews">${reviews}</div></details>
+  </div>
+ </div>`;pop(sc);
 }
 
 /* tema */
