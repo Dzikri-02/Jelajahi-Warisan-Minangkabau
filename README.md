@@ -37,3 +37,4 @@ jelajah-warisan-minangkabau/
 
 ## Perbaruan
 1. citra login github
+2. gila
