@@ -34,3 +34,6 @@ jelajah-warisan-minangkabau/
 - Pilihan tema dan skor terbaik disimpan di `localStorage` browser.
 - Halaman memakai alamat hash (`#beranda`, `#materi-pusaka`, `#kuis`, dan seterusnya), jadi tidak perlu server.
 - Rujukan materi ada di halaman **Sumber Materi** pada website. Pastikan isi materi diverifikasi ke sumber sebelum dikumpulkan.
+
+## Perbaruan
+1. citra login github
