@@ -88,12 +88,12 @@ ol.st{font:16px/1.8 var(--sf);padding-left:24px}
 .guide-title span{color:#8a1712;font-family:Georgia,serif;font-weight:700}
 .guide-title em{color:#c58d28;font-family:"Times New Roman",Times,serif;font-size:1.08em;font-style:italic;font-weight:700}
 #cara .guide-intro{max-width:700px;margin:0 0 26px;color:var(--mu);font:20px/1.6 Georgia,"Times New Roman",serif}
-#cara .st{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 28px;padding:0;list-style:none;counter-reset:guide-step}
-#cara .st li{display:grid;grid-template-columns:40px minmax(0,1fr);align-content:start;column-gap:12px;min-height:112px;margin:0;padding:16px;border:1px solid var(--hbd);border-radius:16px;background:var(--hcd);color:var(--fg);font:15px/1.55 var(--sf);counter-increment:guide-step}
-#cara .st li::before{content:counter(guide-step,decimal-leading-zero);grid-row:1 / span 2;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--y);color:#2a1a05;font:700 13px var(--sf)}
-#cara .st li strong{display:block;margin:1px 0 4px;color:var(--hd);font:700 19px/1.3 Georgia,"Times New Roman",serif}
+#cara .st{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 36px;margin:0 0 28px;padding:0;list-style:none;counter-reset:guide-step}
+#cara .st li{display:grid;grid-template-columns:28px minmax(0,1fr);align-content:start;column-gap:10px;margin:0;padding:12px 0;color:var(--fg);font:15px/1.55 var(--sf);counter-increment:guide-step}
+#cara .st li::before{content:counter(guide-step,decimal-leading-zero);grid-row:1 / span 2;display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--hbd);border-radius:50%;color:var(--hacc);font:400 13px var(--sf)}
+#cara .st li strong{display:block;margin:0 0 4px;color:var(--hd);font:400 19px/1.3 Georgia,"Times New Roman",serif}
 #cara .st li span{color:var(--mu);font:15px/1.55 var(--sf)}
-#cara .st li:last-child{grid-column:1/-1;min-height:auto}
+#cara .st li:last-child{grid-column:1/-1}
 #cara h4{margin-top:30px}
 .rank-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .rank-grid .rk{margin:0;border:1px solid rgba(232,179,57,.28)}
@@ -200,7 +200,7 @@ ol.rf{font:14px/1.7 var(--sf);padding-left:22px}
  .welcome h2{margin-bottom:16px;font-size:clamp(30px,5.5vw,36px)}
  .welcome-lead{margin-bottom:18px;font-size:17px}
  #cara .st{grid-template-columns:1fr;gap:9px}
- #cara .st li,#cara .st li:last-child{grid-column:auto;min-height:auto;padding:13px}
+ #cara .st li,#cara .st li:last-child{grid-column:auto;padding:10px 0}
  #cara .st li strong{font-size:18px}
  #cara .st li span{font-size:14px}
  #cara .rank-grid{grid-template-columns:1fr}
