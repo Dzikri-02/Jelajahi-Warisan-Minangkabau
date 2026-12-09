@@ -41,5 +41,5 @@ jelajah-warisan-minangkabau/
 - Rujukan materi ada di halaman **Sumber Materi** pada website. Pastikan isi materi diverifikasi ke sumber sebelum dikumpulkan.
 
 ## Perbaruan
-1. citra login github
-2. gila
+1. citra login githu
+2. Dzikri melanjutkan tugasnya
