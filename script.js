@@ -212,7 +212,8 @@ document.addEventListener("keydown",e=>{
  else if(e.key==="Enter"&&e.target.tagName!=="BUTTON")nxt();
 });
 const FK=["Minangkabau dikenal sebagai salah satu masyarakat matrilineal terbesar di dunia.","Rumah Gadang disebut gadang bukan karena ukurannya, melainkan karena fungsinya sebagai pusat kehidupan kaum.","Orang sesuku dianggap seketurunan, sehingga adat melarang mereka saling menikah.","Pusaka tinggi pada prinsipnya tidak boleh dijual, kecuali dalam keadaan mendesak dan dengan persetujuan kaum.","Secara tradisional laki-laki dewasa belajar mengaji, adat, dan silat di surau.","Pantun adat mengibaratkan atap gonjong seperti rebung yang baru tumbuh."];let fi=0;
-function fact(){const e=$("#fct");e.classList.add("o");setTimeout(()=>{e.innerHTML="<span><b style='color:var(--hacc)'>Tahukah kamu?</b> "+FK[fi++%FK.length]+"</span>";e.classList.remove("o")},matchMedia("(prefers-reduced-motion:reduce)").matches?0:350)}
+function fact(){const e=$("#fct");e.classList.add("o");setTimeout(()=>{e.innerHTML="<span><b style='color:var(--y)'>Tahukah kamu?</b> "+FK[fi++%FK.length]+"</span>";e.classList.remove("o")},matchMedia("(prefers-reduced-motion:reduce)").matches?0:350)}
+$("#next-fact").onclick=fact;
 function bestChip(){const b=+ls.get("jwm_best_r")||0,e=$("#bst");e.hidden=!b;if(b)e.textContent="Skor terbaikmu: "+b+" \u00b7 "+rk(b)[0]}
 fact();setInterval(fact,7000);bestChip();addEventListener("hashchange",()=>{if(!location.hash||location.hash==="#beranda")bestChip()});
 const glpos=e=>{const g=e.target.closest&&e.target.closest(".gl");if(g)g.classList.toggle("r",g.getBoundingClientRect().left>innerWidth/2)};document.addEventListener("mouseover",glpos);document.addEventListener("focusin",glpos);

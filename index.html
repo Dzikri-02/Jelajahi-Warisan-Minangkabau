@@ -44,13 +44,50 @@
 
 <main id="main" tabindex="-1">
 <section id="beranda" class="v">
- <div class="hero"><div class="wrap"><div class="frame">
-  <h1>Jelajahi Warisan Minangkabau</h1>
-  <p>Pelajari sistem kekerabatan matrilineal, harta pusaka tinggi dan rendah, harta pencaharian, peran keluarga dan kaum, serta Rumah Gadang lewat materi singkat dan kuis interaktif.</p>
-  <button class="btn b1" type="button" data-q="r">Mulai kuis acak</button><a class="btn b2" href="#cara">Lihat cara bermain</a>
-  <div class="cards" id="cards"></div>
-  <div class="fact"><p id="fct" aria-live="off"></p><p id="bst" hidden></p></div>
- </div></div></div>
+ <div class="hero home-hero"><div class="wrap home-hero-wrap">
+  <div class="home-hero-copy">
+   <p class="home-eyebrow">Mengenal warisan budaya Ranah Minang</p>
+   <h1>Mengenal Warisan<br><span>Adat Minangkabau</span></h1>
+   <p>Sebuah peradaban luhur dari Ranah Minang yang kaya akan nilai adat, budaya, dan kearifan lokal.</p>
+  </div>
+ </div></div>
+ <div class="home-content">
+  <aside class="home-quiz">
+   <svg class="home-quiz-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 17 24 7l20 10-20 10L4 17Z"/><path d="M12 21v11c7 7 17 7 24 0V21M43 18v13"/><path d="M18 37h12"/></svg>
+   <div class="home-quiz-copy">
+    <h2>Mulai Uji Pengetahuanmu!</h2>
+    <p>Ikuti kuis interaktif untuk menguji seberapa jauh kamu mengenal adat Minangkabau.</p>
+    <p id="bst" hidden></p>
+   </div>
+   <button class="home-action primary" type="button" data-q="r">Kerjakan Kuis <span aria-hidden="true">›</span></button>
+  </aside>
+  <section class="home-materials" aria-labelledby="home-materials-title">
+   <h2 id="home-materials-title"><span aria-hidden="true"></span>Jelajahi Materi<span aria-hidden="true"></span></h2>
+   <div class="cards" id="cards"></div>
+  </section>
+  <div class="home-feature-grid">
+   <article class="home-feature home-about">
+    <img class="home-feature-image" src="assets/materi-harta-pusaka.jpeg" alt="Perhiasan emas tradisional Minangkabau">
+    <div class="home-feature-copy">
+     <h3><svg class="i" aria-hidden="true"><use href="#i4"/></svg>Tentang Adat Minangkabau</h3>
+     <p>Adat Minangkabau berpegang pada sistem matrilineal, nilai musyawarah, dan filosofi hidup “adat basandi syarak, syarak basandi Kitabullah”.</p>
+     <a class="home-text-link" href="#materi-matrilineal">Pelajari Lebih Lanjut <span aria-hidden="true">›</span></a>
+    </div>
+   </article>
+   <article class="home-feature home-fact">
+    <div class="home-feature-copy">
+     <h3><span class="home-star" aria-hidden="true">★</span>Fakta Unik Minangkabau</h3>
+     <div class="fact"><p id="fct" aria-live="off"></p></div>
+     <button class="home-text-link" id="next-fact" type="button">Lihat Fakta Lainnya <span aria-hidden="true">›</span></button>
+    </div>
+   </article>
+  </div>
+ </div>
+ <footer class="home-footer">
+  <span class="home-footer-brand"><svg class="i" aria-hidden="true"><use href="#i4"/></svg>Warisan Adat Minangkabau</span>
+  <nav aria-label="Navigasi kaki halaman"><a href="#sumber">Sumber Materi</a><a href="#cara">Panduan Bermain</a></nav>
+  <span class="home-footer-note">Belajar dan mengenal budaya Minangkabau</span>
+ </footer>
 </section>
 
 <section id="materi" class="v sec" hidden><div class="wrap" id="mp"></div></section>
