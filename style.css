@@ -16,6 +16,8 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stro
 .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:19;background:#130f0e;color:#f5ecdc;font-family:var(--sf);border-bottom:2px solid var(--y)}
 .top .wrap{display:flex;align-items:center;gap:12px;height:62px}
 .brand{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font:18px/1.15 Georgia,serif}
+.brand>span:last-child{font-family:"Monotype Corsiva","URW Chancery L",cursive;font-style:normal;font-weight:400;letter-spacing:.2px}
+.brand>span:last-child i{font-family:"Monotype Corsiva","URW Chancery L",cursive;font-style:normal;font-weight:400;font-synthesis:none;text-shadow:none}
 .logo{flex:none;width:40px;height:40px;border:2px solid var(--y);border-radius:10px;display:grid;place-items:center;color:var(--y)}
 .pill,.ic{background:none;border:1px solid rgba(232,179,57,.6);color:#f5ecdc;cursor:pointer;font:700 13px var(--sf)}
 .pill{border-radius:99px;padding:8px 14px;white-space:nowrap}.pill span:first-child{margin-right:6px}
