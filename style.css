@@ -15,7 +15,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stro
 .skip{position:fixed;left:12px;top:-80px;z-index:30;background:var(--y);color:#2a1a05;border:0;border-radius:8px;padding:10px 16px;font:700 14px var(--sf);cursor:pointer}
 .skip:focus{top:calc(10px + env(safe-area-inset-top,0px))}
 .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:19;background:#130f0e;color:#f5ecdc;font-family:var(--sf);border-bottom:2px solid var(--y)}
-.top .wrap{display:flex;align-items:center;gap:12px;height:62px}
+.top .wrap{display:flex;align-items:center;gap:12px;height:62px;max-width:1440px}
 .brand{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font:18px/1.15 Georgia,serif}
 .brand>span:last-child{font-family:"Monotype Corsiva","URW Chancery L",cursive;font-size:21px;font-style:normal;font-weight:400;letter-spacing:.2px}
 .brand>span:last-child i{font-family:"Monotype Corsiva","URW Chancery L",cursive;font-style:normal;font-weight:400;font-synthesis:none;text-shadow:none}
@@ -145,9 +145,9 @@ ol.rf{font:14px/1.7 var(--sf);padding-left:22px}
 .pill svg{width:18px;height:18px;vertical-align:middle}
 #beranda{background:var(--bg);color:var(--fg)}
 #beranda .home-hero{min-height:330px;display:flex;align-items:center;padding:42px 0 56px;background:var(--bg)}
-#beranda .home-hero::before{inset:0;background:url("assets/beranda-background.jpeg") center 30%/cover no-repeat;filter:none}
+#beranda .home-hero::before{inset:0;background:url("assets/beranda-background.jpeg") center 45%/cover no-repeat;filter:none}
 #beranda .home-hero::after{background:linear-gradient(90deg,var(--hfr) 0%,var(--hfr) 32%,transparent 100%),var(--hov)}
-#beranda .home-hero-wrap{width:100%;max-width:1180px}
+#beranda .home-hero-wrap{width:100%;max-width:1440px}
 #beranda .home-hero-copy{max-width:590px}
 #beranda .home-eyebrow{margin:0 0 10px;color:var(--hd);font:800 11px/1.4 var(--sf);letter-spacing:.16em;text-transform:uppercase}
 #beranda .home-hero-copy h1{margin:0 0 12px;color:var(--hh);font:700 clamp(38px,5vw,58px)/1.02 Georgia,"Times New Roman",serif;letter-spacing:-.025em}
@@ -156,7 +156,7 @@ ol.rf{font:14px/1.7 var(--sf);padding-left:22px}
 .home-action{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:40px;padding:8px 16px;border:1px solid var(--y);border-radius:999px;font:700 12px/1.2 var(--sf);text-decoration:none;cursor:pointer}
 .home-action.primary{background:var(--y);color:#211708}
 .home-action:hover{box-shadow:0 0 0 3px rgba(232,179,57,.2)}
-.home-content{position:relative;z-index:3;max-width:1180px;margin:-20px auto 0;padding:0 18px 20px}
+.home-content{position:relative;z-index:3;max-width:1440px;margin:-20px auto 0;padding:0 18px 20px}
 .home-materials{padding:12px 24px 14px;border:2px solid var(--hbd);border-radius:18px;background:var(--hfr);box-shadow:0 12px 32px rgba(0,0,0,.2)}
 .home-materials h2{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 0 8px;color:var(--hd);font:700 24px/1.2 Georgia,"Times New Roman",serif}
 .home-materials h2 span{width:min(90px,12vw);height:1px;background:linear-gradient(90deg,transparent,var(--hbd))}
@@ -178,12 +178,12 @@ ol.rf{font:14px/1.7 var(--sf);padding-left:22px}
 .home-star{color:var(--y);font:24px/1 Arial,sans-serif}
 .home-fact .fact{max-width:none;margin:0 0 7px;color:var(--hfg)}
 .home-fact .fact #fct{display:block;min-height:40px;padding:0;border:0;border-radius:0;background:none;font:12px/1.45 var(--sf)}
-.home-quiz{display:grid;grid-template-columns:54px minmax(0,1fr) auto;align-items:center;gap:16px;margin:-12px 9% 20px;padding:10px 24px;border:1px solid var(--hbd);border-radius:15px;background:linear-gradient(110deg,var(--hcd),var(--hfr));color:var(--fg)}
+.home-quiz{display:grid;grid-template-columns:54px minmax(0,1fr) auto;align-items:center;gap:16px;margin:-12px 5% 20px;padding:10px 24px;border:1px solid var(--hbd);border-radius:15px;background:linear-gradient(110deg,var(--hcd),var(--hfr));color:var(--fg)}
 .home-quiz-icon{width:48px;height:48px;fill:none;stroke:var(--hd);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
 .home-quiz-copy h2{margin:0 0 3px;color:var(--hd);font:700 19px/1.2 Georgia,"Times New Roman",serif}
 .home-quiz-copy p{margin:0;color:var(--hfg);font:12px/1.4 var(--sf)}
 .home-quiz-copy #bst{margin-top:4px;color:var(--hd)}
-.home-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px max(18px,calc((100vw - 1180px)/2));border-top:1px solid var(--hbd);background:var(--bg);color:var(--fg);font:11px/1.3 var(--sf)}
+.home-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px max(18px,calc((100vw - 1440px)/2 + 18px));border-top:1px solid var(--hbd);background:var(--bg);color:var(--fg);font:11px/1.3 var(--sf)}
 .home-footer-brand{display:flex;align-items:center;gap:8px}
 .home-footer-brand .i{width:22px;height:22px;color:var(--hd)}
 .home-footer nav{display:flex;gap:14px}
@@ -191,7 +191,7 @@ ol.rf{font:14px/1.7 var(--sf);padding-left:22px}
 .home-footer a:hover{color:var(--hd)}
 .home-footer-note{color:var(--mu)}
 @media(max-width:820px){#beranda .cards{grid-template-columns:repeat(2,minmax(0,1fr))}.home-feature-grid{grid-template-columns:1fr}.home-quiz{margin:-12px 3% 20px}}
-@media(max-width:640px){#beranda .home-hero{min-height:330px;align-items:flex-start;padding:34px 0 54px}#beranda .home-hero::before{background-position:62% center}#beranda .home-hero::after{background:linear-gradient(90deg,rgba(16,13,9,.97),rgba(16,13,9,.8) 65%,rgba(16,13,9,.35))}.home-content{margin-top:-18px;padding:0 12px 16px}.home-materials{padding:12px 10px}.home-materials h2{gap:8px;font-size:21px}#beranda .cards{gap:9px}#beranda .card{min-height:70px;font-size:11px}.home-feature-image{flex-basis:30%;width:30%}.home-feature-copy{padding:12px 11px}.home-feature-copy h3{font-size:15px}.home-feature-copy>p{font-size:11px}.home-fact .home-feature-copy{max-width:80%}.home-quiz{grid-template-columns:38px minmax(0,1fr);gap:10px;margin:-10px 0 16px;padding:12px}.home-quiz-icon{width:38px;height:38px}.home-quiz-copy h2{font-size:17px}.home-quiz>.home-action{grid-column:1/-1;justify-self:end}.home-footer{flex-wrap:wrap;justify-content:center;padding:12px 18px;text-align:center}.home-footer-note{flex-basis:100%}}
+@media(max-width:640px){#beranda .home-hero{min-height:330px;align-items:flex-start;padding:34px 0 54px}#beranda .home-hero::before{background-position:center 45%}#beranda .home-hero::after{background:linear-gradient(90deg,rgba(16,13,9,.97),rgba(16,13,9,.8) 65%,rgba(16,13,9,.35))}.home-content{margin-top:-18px;padding:0 12px 16px}.home-materials{padding:12px 10px}.home-materials h2{gap:8px;font-size:21px}#beranda .cards{gap:9px}#beranda .card{min-height:70px;font-size:11px}.home-feature-image{flex-basis:30%;width:30%}.home-feature-copy{padding:12px 11px}.home-feature-copy h3{font-size:15px}.home-feature-copy>p{font-size:11px}.home-fact .home-feature-copy{max-width:80%}.home-quiz{grid-template-columns:38px minmax(0,1fr);gap:10px;margin:-10px 0 16px;padding:12px}.home-quiz-icon{width:38px;height:38px}.home-quiz-copy h2{font-size:17px}.home-quiz>.home-action{grid-column:1/-1;justify-self:end}.home-footer{flex-wrap:wrap;justify-content:center;padding:12px 18px;text-align:center}.home-footer-note{flex-basis:100%}}
 @media(max-width:640px){.sec>.wrap{margin-left:12px;margin-right:12px;padding:18px 14px}.panel .pic{height:165px}.panel .pic svg{max-height:104px}.panel .pic img{height:100%;max-height:none}.panel h3{margin-top:8px}}
 .card{position:relative}.card:hover,.card:focus-visible{background:var(--hbd);color:#2a1a05;border-color:var(--hbd);box-shadow:0 16px 30px rgba(0,0,0,.42),0 0 0 4px var(--hrg);z-index:2}
 @media(prefers-reduced-motion:no-preference){.card,.card svg{transition:transform .22s ease,box-shadow .22s ease,background .22s ease,color .22s ease}.card:hover,.card:focus-visible{transform:translateY(-8px) scale(1.05)}.card:hover svg,.card:focus-visible svg{transform:scale(1.18)}}
@@ -284,5 +284,5 @@ ol.rf{font:14px/1.7 var(--sf);padding-left:22px}
  .result-actions .btn{padding:9px 10px}
  .result-secondary{margin-top:10px}
 }
-@media(max-width:640px){#beranda .home-hero::before{background-position:62% 35%}}
+@media(max-width:640px){#beranda .home-hero::before{background-position:center 45%}#beranda .home-hero-copy h1{font-size:clamp(32px,8vw,42px)}}
 @media(max-width:640px){#beranda .home-hero::after{background:linear-gradient(90deg,var(--hfr) 0%,var(--hfr) 65%,transparent 100%),var(--hov)}}
