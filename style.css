@@ -145,7 +145,7 @@ ol.rf{font:14px/1.7 var(--sf);padding-left:22px}
 .pill svg{width:18px;height:18px;vertical-align:middle}
 #beranda{background:var(--bg);color:var(--fg)}
 #beranda .home-hero{min-height:330px;display:flex;align-items:center;padding:42px 0 56px;background:var(--bg)}
-#beranda .home-hero::before{inset:0;background:url("assets/beranda-background.jpeg") center 45%/cover no-repeat;filter:none}
+#beranda .home-hero::before{inset:0;background:url("assets/beranda-rumah-gadang.png") center 52%/cover no-repeat;filter:none}
 #beranda .home-hero::after{background:linear-gradient(90deg,var(--hfr) 0%,var(--hfr) 32%,transparent 100%),var(--hov)}
 #beranda .home-hero-wrap{width:100%;max-width:1440px}
 #beranda .home-hero-copy{max-width:590px}
