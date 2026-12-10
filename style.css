@@ -173,7 +173,9 @@ ol.rf{font:14px/1.7 var(--sf);padding-left:22px}
 .home-feature-copy>p{margin:0 0 9px;color:var(--hfg);font:12px/1.45 var(--sf)}
 .home-text-link{display:inline-flex;align-items:center;gap:8px;margin:0;padding:5px 11px;border:1px solid var(--hbd);border-radius:999px;background:var(--hcd);color:var(--hd);font:700 11px/1.2 var(--sf);text-decoration:none;cursor:pointer}
 .home-text-link:hover{background:var(--hbd);color:#211708}
-.home-fact{background:linear-gradient(90deg,var(--hfr) 0%,var(--hfr) 42%,transparent 100%),url("assets/rumah-gadang.jpeg") center 48%/cover no-repeat}
+.home-fact{background:var(--hfr)}
+.home-fact::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,var(--hfr) 0%,var(--hfr) 42%,transparent 100%),var(--home-fact-image,url("assets/rumah-gadang.jpeg")) center 48%/cover no-repeat;transition:opacity 1s ease}
+.home-fact.is-changing::before{opacity:0}
 .home-fact .home-feature-copy{max-width:74%}
 .home-star{color:var(--y);font:24px/1 Arial,sans-serif}
 .home-fact .fact{max-width:none;margin:0 0 7px;color:var(--hfg)}

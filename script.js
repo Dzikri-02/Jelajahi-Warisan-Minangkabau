@@ -211,6 +211,20 @@ document.addEventListener("keydown",e=>{
  if(k.length===1&&i>0)pick(i-1);
  else if(e.key==="Enter"&&e.target.tagName!=="BUTTON")nxt();
 });
+const HOME_FACT_IMAGES=["assets/rumah-gadang.jpeg","assets/materi-rumah-gadang.jpeg","assets/kuis-rumah-gadang-keluarga.jpeg"];
+const homeFact=$("#beranda .home-fact");
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
+ HOME_FACT_IMAGES.slice(1).forEach(src=>{const image=new Image();image.src=src});
+ let homeFactImageIndex=0;
+ setInterval(()=>{
+  homeFact.classList.add("is-changing");
+  setTimeout(()=>{
+   homeFactImageIndex=(homeFactImageIndex+1)%HOME_FACT_IMAGES.length;
+   homeFact.style.setProperty("--home-fact-image",`url("${HOME_FACT_IMAGES[homeFactImageIndex]}")`);
+   homeFact.classList.remove("is-changing");
+  },1000);
+ },4000);
+}
 const FK=["Minangkabau dikenal sebagai salah satu masyarakat matrilineal terbesar di dunia.","Rumah Gadang disebut gadang bukan karena ukurannya, melainkan karena fungsinya sebagai pusat kehidupan kaum.","Orang sesuku dianggap seketurunan, sehingga adat melarang mereka saling menikah.","Pusaka tinggi pada prinsipnya tidak boleh dijual, kecuali dalam keadaan mendesak dan dengan persetujuan kaum.","Secara tradisional laki-laki dewasa belajar mengaji, adat, dan silat di surau.","Pantun adat mengibaratkan atap gonjong seperti rebung yang baru tumbuh."];let fi=0;
 function fact(){const e=$("#fct");e.classList.add("o");setTimeout(()=>{e.innerHTML="<span><b style='color:var(--y)'>Tahukah kamu?</b> "+FK[fi++%FK.length]+"</span>";e.classList.remove("o")},matchMedia("(prefers-reduced-motion:reduce)").matches?0:350)}
 $("#next-fact").onclick=fact;
